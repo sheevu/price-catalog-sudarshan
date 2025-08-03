@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudarshan AI Labs - Digital Solutions Catalog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px #f59e0b; }
+            50% { box-shadow: 0 0 20px #f59e0b, 0 0 30px #f59e0b; }
+            100% { box-shadow: 0 0 5px #f59e0b; }
+        }
+        
+        .bounce { animation: bounce 2s infinite; }
+        .pulse { animation: pulse 2s infinite; }
+        .slide-in { animation: slideIn 0.8s ease-out; }
+        .glow { animation: glow 2s infinite; }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        
+        .bundle-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .bundle-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .price-highlight {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 text-white py-6 md:py-8 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-2xl md:text-4xl lg:text-6xl font-black mb-4 bounce leading-tight">
+                🚀 Digital Marketing & Tech Solutions from ₹89
+            </h1>
+            <h2 class="text-lg md:text-2xl lg:text-3xl font-bold text-yellow-300 pulse">
+                Sudarshan AI Labs - Lucknow's #1 Local Digital Partner
+            </h2>
+            <p class="text-sm md:text-lg lg:text-xl mt-4 font-semibold">Trusted by 300+ Shops | Get Online in 24 Hrs!</p>
+        </div>
+    </div>
+
+    <!-- FREE MSME Highlight -->
+    <div class="bg-gradient-to-r from-orange-400 to-red-500 text-white py-3 md:py-4 px-4 glow">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-lg md:text-2xl lg:text-3xl font-black bounce leading-tight">
+                🎁 FREE MSME/Udyam Registration Help in Every Pack! 🎁
+            </h3>
+        </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        <!-- A'La-carte Services -->
+        <div class="mb-12 slide-in">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-4xl font-black text-gray-800 mb-4">
+                    🛍️ A'La-carte / Individual Digital Services
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600">Pick What You Need - Pay Only for What You Use!</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                <div class="service-card bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-blue-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">🏪</span>
+                        <h3 class="text-lg md:text-xl font-bold">Instant Online Store</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹89</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Launch your store in 24 hrs, Easy setup, Mobile responsive</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Order Now</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-yellow-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">🤖</span>
+                        <h3 class="text-lg md:text-xl font-bold">WhatsApp Business Bot</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹129</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Automate replies, Payment Integration, Customer support 24/7</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-yellow-500 hover:bg-yellow-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Automate Now</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-pink-50 to-pink-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-pink-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">✍️</span>
+                        <h3 class="text-lg md:text-xl font-bold">Content Writing</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹499</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Professional articles, DA 80+ backlinks, SEO optimized content</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-pink-500 hover:bg-pink-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Get Content</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-orange-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">🎯</span>
+                        <h3 class="text-lg md:text-xl font-bold">Business Consultation</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹499</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Growth strategies, Free SEO audit, Personalized roadmap</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Book Session</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-red-50 to-red-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-red-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">🔍</span>
+                        <h3 class="text-lg md:text-xl font-bold">SEO & Content Boost</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹599/mo</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Targeted Keywords, 2 Blogs, High DA backlinks, Google ranking</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-red-500 hover:bg-red-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Rank Higher</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-purple-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">📱</span>
+                        <h3 class="text-lg md:text-xl font-bold">Social Media Marketing</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹999/mo</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">15 Posts, 5 Reels, Targeted Ads Setup, Analytics & Growth tracking</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Start Growing</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-indigo-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">📄</span>
+                        <h3 class="text-lg md:text-xl font-bold">Landing Pages</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹1,500</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">High conversion, WhatsApp integration, Lead generation focused</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-indigo-500 hover:bg-indigo-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Generate Leads</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-teal-50 to-teal-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-teal-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">📊</span>
+                        <h3 class="text-lg md:text-xl font-bold">Excel Automation</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹1,999</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">Custom dashboards, Automated trackers, Business analytics</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-teal-500 hover:bg-teal-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Automate Excel</a>
+                </div>
+
+                <div class="service-card bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-4 md:p-6 shadow-lg border-l-4 border-green-500">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl md:text-3xl mr-3">🌐</span>
+                        <h3 class="text-lg md:text-xl font-bold">Custom Website</h3>
+                    </div>
+                    <p class="price-highlight text-2xl md:text-3xl font-black mb-2">₹3,500</p>
+                    <p class="text-gray-600 mb-3 text-sm md:text-base">5 pages, Unique design, Mobile-friendly, Fast loading, SEO ready</p>
+                    <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-semibold inline-block transition-all w-full text-center">Get Started</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Value Bundles -->
+        <div class="mb-12 slide-in">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-4xl font-black text-gray-800 mb-4">
+                    🎯 Top Value Bundles
+                </h2>
+                <p class="text-lg md:text-xl text-gray-600">Maximum Growth at Unbeatable Prices!</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                <div class="bundle-card rounded-xl p-4 md:p-6 text-white pulse h-full flex flex-col">
+                    <div class="text-center mb-4">
+                        <span class="text-3xl md:text-4xl">🌱</span>
+                        <h3 class="text-lg md:text-2xl font-bold mt-2">Tech Swaraj Pack</h3>
+                        <p class="text-3xl md:text-4xl font-black text-yellow-300 mt-2">₹89</p>
+                        <p class="text-xs md:text-sm opacity-90">One-time</p>
+                    </div>
+                    <ul class="text-xs md:text-sm space-y-2 mb-4 flex-grow">
+                        <li>✅ Single-page Online Store</li>
+                        <li>✅ Upload 30 Products</li>
+                        <li>✅ Free Udyam Certificate</li>
+                        <li>✅ Hindi CRM Integration</li>
+                        <li>✅ 24/7 Support</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-gray-800 px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-bold inline-block transition-all w-full">Start @ ₹89</a>
+                    </div>
+                </div>
+
+                <div class="bundle-card rounded-xl p-4 md:p-6 text-white h-full flex flex-col">
+                    <div class="text-center mb-4">
+                        <span class="text-3xl md:text-4xl">🚀</span>
+                        <h3 class="text-lg md:text-2xl font-bold mt-2">Kick-Start Pack</h3>
+                        <p class="text-3xl md:text-4xl font-black text-yellow-300 mt-2">₹499</p>
+                        <p class="text-xs md:text-sm opacity-90">One-time</p>
+                    </div>
+                    <ul class="text-xs md:text-sm space-y-2 mb-4 flex-grow">
+                        <li>✅ 30-min Expert Growth Consultation</li>
+                        <li>✅ SEO Audit & Optimization</li>
+                        <li>✅ High-Converting Landing Page</li>
+                        <li>✅ WhatsApp Business Setup</li>
+                        <li>✅ 3 Social Posts + 1 SEO Article</li>
+                        <li>✅ Content Marketing Strategy</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-gray-800 px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-bold inline-block transition-all w-full">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="bundle-card rounded-xl p-4 md:p-6 text-white h-full flex flex-col">
+                    <div class="text-center mb-4">
+                        <span class="text-3xl md:text-4xl">📱</span>
+                        <h3 class="text-lg md:text-2xl font-bold mt-2">Social Booster</h3>
+                        <p class="text-3xl md:text-4xl font-black text-yellow-300 mt-2">₹999</p>
+                        <p class="text-xs md:text-sm opacity-90">Per month</p>
+                    </div>
+                    <ul class="text-xs md:text-sm space-y-2 mb-4 flex-grow">
+                        <li>✅ 15 Posts + 5 High-Impact Reels</li>
+                        <li>✅ Advanced Content Strategy</li>
+                        <li>✅ 2 Expert Blogs (High DA)</li>
+                        <li>✅ Social Profiles Optimization</li>
+                        <li>✅ Monthly Calendar & Insights</li>
+                        <li>✅ Hashtag Research & Analytics</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-gray-800 px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-bold inline-block transition-all w-full">Boost Now</a>
+                    </div>
+                </div>
+
+                <div class="bundle-card rounded-xl p-4 md:p-6 text-white glow h-full flex flex-col">
+                    <div class="text-center mb-4">
+                        <span class="text-3xl md:text-4xl">🏪</span>
+                        <h3 class="text-lg md:text-2xl font-bold mt-2">Vyapari Udaan</h3>
+                        <p class="text-3xl md:text-4xl font-black text-yellow-300 mt-2">₹889</p>
+                        <p class="text-xs md:text-sm opacity-90">One-time</p>
+                        <div class="bg-red-500 text-white px-2 py-1 rounded-full text-xs mt-2 inline-block">
+                            MOST POPULAR
+                        </div>
+                    </div>
+                    <ul class="text-xs md:text-sm space-y-2 mb-4 flex-grow">
+                        <li>✅ Everything in Kick-Start Pack</li>
+                        <li>✅ Full Online Store Setup</li>
+                        <li>✅ Upload 40+ Products</li>
+                        <li>✅ Premium 24/7 Support</li>
+                        <li>✅ Advanced Analytics Dashboard</li>
+                        <li>✅ Free Domain & Hosting Setup</li>
+                    </ul>
+                    <div class="text-center mt-auto">
+                        <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-yellow-400 hover:bg-yellow-500 text-gray-800 px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-bold inline-block transition-all pulse w-full">Choose Popular</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Sudarshan AI Labs -->
+        <div class="mb-12 slide-in">
+            <div class="bg-gradient-to-r from-green-400 to-blue-500 rounded-2xl p-8 text-white">
+                <h2 class="text-4xl font-black text-center mb-8">
+                    🏆 Why Sudarshan AI Labs?
+                </h2>
+                <div class="grid md:grid-cols-4 gap-6 text-center">
+                    <div class="pulse">
+                        <span class="text-5xl block mb-4">🤝</span>
+                        <h3 class="text-xl font-bold mb-2">Local Trust</h3>
+                        <p>Lucknow-based team that understands your market</p>
+                    </div>
+                    <div class="pulse">
+                        <span class="text-5xl block mb-4">⚡</span>
+                        <h3 class="text-xl font-bold mb-2">24/7 Support</h3>
+                        <p>Hindi & English support whenever you need</p>
+                    </div>
+                    <div class="pulse">
+                        <span class="text-5xl block mb-4">📈</span>
+                        <h3 class="text-xl font-bold mb-2">Proven Results</h3>
+                        <p>300+ successful businesses already growing</p>
+                    </div>
+                    <div class="pulse">
+                        <span class="text-5xl block mb-4">💰</span>
+                        <h3 class="text-xl font-bold mb-2">Budget Pricing</h3>
+                        <p>Premium quality at prices you can afford</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="bg-gradient-to-r from-red-500 to-pink-600 rounded-2xl p-6 md:p-8 text-white text-center mb-8 glow">
+            <h2 class="text-2xl md:text-4xl font-black mb-4 bounce">
+                🚀 Ready to Transform Your Business?
+            </h2>
+            <p class="text-lg md:text-2xl font-bold mb-2">Don't Wait - Your Competitors Are Already Online!</p>
+            <p class="text-sm md:text-lg mb-6 opacity-90">Join 300+ successful businesses in Lucknow & nearby cities</p>
+            
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 md:p-6 mb-6">
+                <h3 class="text-lg md:text-xl font-bold mb-3">🎯 Get Started in 3 Simple Steps:</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm md:text-base">
+                    <div class="flex items-center justify-center">
+                        <span class="bg-yellow-400 text-gray-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-2">1</span>
+                        <span>Click Order Button</span>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <span class="bg-yellow-400 text-gray-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-2">2</span>
+                        <span>Fill Quick Form</span>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <span class="bg-yellow-400 text-gray-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-2">3</span>
+                        <span>Get Online in 24hrs</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+                <a href="https://whatsform.com/okb7v6" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 md:py-4 px-6 md:px-8 rounded-full text-lg md:text-xl pulse transform hover:scale-105 transition-all inline-block w-full md:w-auto shadow-2xl">
+                    📱 Order Now via WhatsApp
+                </a>
+                <a href="tel:+919336299912" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 md:py-4 px-6 md:px-8 rounded-full text-lg md:text-xl pulse transform hover:scale-105 transition-all inline-block w-full md:w-auto shadow-2xl">
+                    📞 Call +91-9336299912
+                </a>
+            </div>
+            
+            <p class="text-xs md:text-sm mt-4 opacity-75">💯 100% Satisfaction Guaranteed | 🔒 Secure Payment | ⚡ 24/7 Support</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="bg-gray-800 text-white py-6 md:py-8 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 text-center">
+                <div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-4 text-green-400">📱 WhatsApp</h3>
+                    <p class="text-lg md:text-xl">+91-9336299912</p>
+                    <p class="text-xs md:text-sm opacity-75">Available 24/7</p>
+                </div>
+                <div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-4 text-blue-400">🌐 Website</h3>
+                    <p class="text-lg md:text-xl">sudarshan-ai-labs.com</p>
+                    <p class="text-xs md:text-sm opacity-75">Visit for more details</p>
+                </div>
+                <div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-4 text-yellow-400">📱 Scan to Know More</h3>
+                    <div class="bg-white w-20 h-20 md:w-24 md:h-24 mx-auto rounded-lg flex items-center justify-center">
+                        <p class="text-gray-800 text-xs text-center">QR Code<br>Space</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-6 md:mt-8 pt-6 md:pt-8 border-t border-gray-600">
+                <p class="text-base md:text-lg font-semibold mb-4">🚀 NAVA-NETRA NEURAL SUDARSHAN LABS PRIVATE LIMITED</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs md:text-sm opacity-90 max-w-4xl mx-auto">
+                    <div class="space-y-1">
+                        <p><strong>CIN:</strong> U62099UP2025OPC223943</p>
+                        <p><strong>PAN:</strong> AAKCN4831F</p>
+                        <p><strong>Phone:</strong> +91 91199 93389</p>
+                    </div>
+                    <div class="space-y-1">
+                        <p><strong>Email:</strong> connect@moshinc.org</p>
+                        <p><strong>Address:</strong> C-block, Indira Nagar, Near HAL, Lucknow - 226016, UP</p>
+                    </div>
+                </div>
+                <p class="text-xs md:text-sm opacity-75 mt-4">Making Digital Dreams Reality Since 2023 | Serving Lucknow & Nearby Cities</p>
+            </div>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9696db20a0174448',t:'MTc1NDIzNTAyMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
